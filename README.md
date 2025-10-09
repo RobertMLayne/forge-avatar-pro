@@ -1,27 +1,34 @@
-# ForgeAvatar <img src="forgeavatar/assets/logo.png" width="42" />
+# forge-avatar-pro
 
-Remaster tiny, blurry profile pictures into studio-quality avatars.
+Professional avatar generation and management toolkit
 
-| Windows 11 | macOS | Linux |
-| ---------- | ----- | ----- |
-| ✅ first-class | ✅ | ✅ |
+## Overview
 
----
+This is a consolidated project that combines multiple related tools and utilities into a unified repository. Each original project has been preserved as a separate branch to maintain full history and development lineage.
 
-## Features 🚀
+## Project Branches
 
-* **Super-resolution** (Real-ESRGAN ↔ OpenCV fallback)
-* **GFPGAN** face clean-up (optional)
-* **Auto colour revival** (white-balance + CLAHE)
-* Gold-black-gold bezel, rounded-rectangle mask, drop shadow
-* Drag-and-drop GUI with live preview
-* Threaded batch mode
-* Wheels, PyInstaller EXE, and docs deploy via GitHub Actions
+- **forge-avatar**: Forge Avatar
+- **forge-avatar-v2**: Forge Avatar V2
 
----
-
-## Installation
+## Usage
 
 ```bash
-pip install forgeavatar          # core features
-pip install realesrgan gfpgan    # (optional) extra quality
+# Switch to a specific project branch
+git checkout <branch-name>
+
+# View all available branches
+git branch -a
+
+# Compare differences between branches
+git diff branch1..branch2
+```
+
+## Consolidation Details
+
+- **Family**: forge-avatar
+- **Total Projects Merged**: 2
+- **Consolidation Date**: 2025-10-09
+- **Repository Type**: Multi-branch project consolidation
+
+Each branch maintains the complete original project structure and can be developed independently or merged as needed.

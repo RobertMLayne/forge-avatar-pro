@@ -1,27 +1,35 @@
-# Python
+# Dependencies
+node_modules/
+.venv/
+env/
+venv/
 __pycache__/
-*.py[cod]
-*.egg-info/
+
+# Build outputs
 dist/
 build/
-.venv/
-.env
+*.egg-info/
 
-# Node.js
-node_modules/
-npm-debug.log*
-
-# IDEs
+# IDE files
 .vscode/
 .idea/
 *.swp
 *.swo
 
-# OS
+# OS files
 .DS_Store
 Thumbs.db
 
-# Project specific
+# Logs and cache
 *.log
+logs/
+.cache/
+
+# Environment variables
+.env
+.env.local
+
+# Temporary files
 temp/
 tmp/
+*.tmp
