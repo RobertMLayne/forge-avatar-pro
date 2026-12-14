@@ -24,6 +24,16 @@ git branch -a
 git diff branch1..branch2
 ```
 
+## Workflow placeholders
+
+On this branch, the original empty Python and Pages workflow files live in
+`docs/legacy-workflow-placeholders/` with a `.disabled` suffix. They contained
+no build, test or deployment jobs. The scaffold writes its placeholders to the
+same location and preserves existing files on repeat runs.
+
+Run `python -B tests/test_scaffold_workflows.py` to check a fresh scaffold and
+a repeat run in a temporary directory.
+
 ## Consolidation Details
 
 - **Family**: forge-avatar
